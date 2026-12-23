@@ -1,0 +1,8 @@
+body{margin:0;font-family:Verdana,sans-serif;background:#eef4f3;color:#17302e}
+header{background:#14534c;color:#fff;text-align:center;padding:1.5rem}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;width:90%;max-width:960px;margin:2rem auto}
+section{background:#fff;border:2px solid #14534c;border-radius:8px;padding:1rem;margin:.25rem}
+section:hover{background:#fff6d6}
+a{color:#14534c}
+a:hover{color:#b3440f}
+@media (max-width:700px){main{grid-template-columns:1fr}}

@@ -1,0 +1,8 @@
+body{margin:0;font-family:system-ui,sans-serif;background:#f3f5fb;color:#1b2140}
+nav{background:#242c66;padding:.8rem;text-align:center}
+nav a{color:#fff;margin:0 .7rem}
+nav a:hover{color:#ffd166}
+img{display:block;width:100%;height:auto}
+main{max-width:40rem;margin:auto;padding:1rem}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #aab;padding:.5rem;text-align:left}

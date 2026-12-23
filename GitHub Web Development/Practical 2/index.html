@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Registration</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:26rem;margin:auto;padding:1rem}
+input:not([type=checkbox]),select{display:block;width:100%;box-sizing:border-box;padding:.5rem;margin:.25rem 0 1rem}
+button{padding:.5rem 1.2rem;margin:1rem .5rem 0 0}
+</style>
+</head>
+<body>
+<h1>TechFest 2027</h1>
+<p>A one-day college event with coding, cyber security and design contests. Register below.</p>
+<form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Registration received. Thank you!';">
+  <label for="name">Participant name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="phone">Phone number (10 digits)</label>
+  <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+  <label for="dob">Date of birth</label>
+  <input type="date" id="dob" name="dob" required>
+  <label for="category">Event category</label>
+  <select id="category" name="category" required>
+    <option value="">Choose one</option>
+    <option>Coding Contest</option>
+    <option>Capture the Flag</option>
+    <option>Web Design</option>
+  </select>
+  <label><input type="checkbox" name="terms" required> I accept the event terms and conditions</label><br>
+  <button type="submit">Submit</button>
+  <button type="reset" onclick="document.getElementById('msg').textContent=''">Reset</button>
+  <p id="msg" role="status"></p>
+</form>
+</body>
+</html>
